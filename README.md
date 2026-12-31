@@ -22,7 +22,7 @@ needs a hive from 01/10/2026 on
 By hand, or for a hub, where everyone who opens it gets the extension:
 
 ```
-git clone https://github.com/arvoreeducacao/hive-extensions
+git clone https://github.com/arvoreeducacao-oss/hive-extensions
 cp -r hive-extensions/linear ~/.hive/extensions/linear        # this machine only
 cp -r hive-extensions/linear <your hub>/extensions/linear    # everyone who opens that hub
 ```
